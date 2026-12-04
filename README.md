@@ -6,7 +6,8 @@
 - Họ và tên: Trương Duy Tân
 - MSSV: 110123259
 - Lớp: DA23TTD
-- Trường: Đại học Trà Vinh
+- Đại học Trà Vinh
+- Trường: Kỹ Thuật và Công Nghệ
 - Khoa: Công nghệ thông tin
 - GVHD: ThS. Ngô Thanh Huy
 
